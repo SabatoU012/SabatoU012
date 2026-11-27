@@ -31,7 +31,7 @@
 ### 🚀 Projets à la une
 | Projet | Description | Stack |
 |---|---|---|
-| [Monozukuri](https://github.com/SabatoU012/monozukuri-app) | Boutique d'impression 3D : catalogue, impressions sur mesure, comptes clients | Ionic, Angular, Capacitor |
+| [Monozukuri](https://github.com/SabatoU012/monozukuri-nine.vercel.app) | Boutique d'impression 3D : catalogue, impressions sur mesure, comptes clients | Ionic, Angular, Capacitor |
 | [Votre Second Printemps](https://winginsight.be) | Site bien-être réalisé pour une cliente | Django CMS |
 | [RPG 2D](https://github.com/SabatoU012/rpg-2d) | RPG open-world 2D inspiré de Skyrim | C#, MonoGame |
 
