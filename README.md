@@ -1,6 +1,6 @@
 <h1 align="center">Salut, moi c'est Luca 👋</h1>
 <p align="center">
-  Développeur full-stack freelance à Charleroi 🇧🇪 — TypeScript de bout en bout,
+  Développeur full-stack à Charleroi 🇧🇪 — TypeScript de bout en bout,
   avec un pied dans l'électronique et l'impression 3D.
 </p>
 
