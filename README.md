@@ -1,16 +1,42 @@
-## Hi there 👋
+<h1 align="center">Salut, moi c'est Luca 👋</h1>
+<p align="center">
+  Développeur full-stack freelance à Charleroi 🇧🇪 — TypeScript de bout en bout,
+  avec un pied dans l'électronique et l'impression 3D.
+</p>
 
-<!--
-**SabatoU012/SabatoU012** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center">
+  <a href="https://www.linkedin.com/in/ton-profil">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+  </a>
+  <a href="mailto:ton@email.be">
+    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
+  </a>
+  <a href="https://ton-site.be">
+    <img src="https://img.shields.io/badge/Site-000000?style=for-the-badge&logo=About.me&logoColor=white" alt="Site"/>
+  </a>
+</p>
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🔭 En ce moment
+- 🛠️ Je développe **Monozukuri**, une app mobile de boutique d'impression 3D (Ionic Angular + Capacitor)
+- 📚 J'apprends le **C++** et **.NET / Azure**
+- 🔌 Je m'intéresse à l'**IoT et à l'embarqué** (Arduino, automates)
+
+### 🧰 Stack
+<p>
+  <img src="https://skillicons.dev/icons?i=ts,angular,nestjs,postgres,django,docker,linux,arduino,cpp,cs,azure&perline=11" alt="Stack"/>
+</p>
+
+### 🚀 Projets à la une
+| Projet | Description | Stack |
+|---|---|---|
+| [Monozukuri](https://github.com/ton-pseudo/monozukuri-app) | Boutique d'impression 3D : catalogue, impressions sur mesure, comptes clients | Ionic, Angular, Capacitor |
+| [Votre Second Printemps](https://winginsight.be) | Site bien-être réalisé pour une cliente | Django CMS |
+| [RPG 2D](https://github.com/ton-pseudo/rpg-2d) | RPG open-world 2D inspiré de Skyrim | C#, MonoGame |
+
+### 📊 Stats
+<p align="center">
+  <img height="160" src="https://github-readme-stats.vercel.app/api?username=ton-pseudo&show_icons=true&theme=transparent" alt="Stats"/>
+  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ton-pseudo&layout=compact&theme=transparent" alt="Langages"/>
+</p>
