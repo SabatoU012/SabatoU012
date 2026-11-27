@@ -31,12 +31,12 @@
 ### 🚀 Projets à la une
 | Projet | Description | Stack |
 |---|---|---|
-| [Monozukuri](https://github.com/ton-pseudo/monozukuri-app) | Boutique d'impression 3D : catalogue, impressions sur mesure, comptes clients | Ionic, Angular, Capacitor |
+| [Monozukuri](https://github.com/SabatoU012/monozukuri-app) | Boutique d'impression 3D : catalogue, impressions sur mesure, comptes clients | Ionic, Angular, Capacitor |
 | [Votre Second Printemps](https://winginsight.be) | Site bien-être réalisé pour une cliente | Django CMS |
-| [RPG 2D](https://github.com/ton-pseudo/rpg-2d) | RPG open-world 2D inspiré de Skyrim | C#, MonoGame |
+| [RPG 2D](https://github.com/SabatoU012/rpg-2d) | RPG open-world 2D inspiré de Skyrim | C#, MonoGame |
 
 ### 📊 Stats
 <p align="center">
-  <img height="160" src="https://github-readme-stats.vercel.app/api?username=ton-pseudo&show_icons=true&theme=transparent" alt="Stats"/>
-  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ton-pseudo&layout=compact&theme=transparent" alt="Langages"/>
+  <img height="160" src="https://github-readme-stats.vercel.app/api?username=SabatoU012&show_icons=true&theme=transparent" alt="Stats"/>
+  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SabatoU012&layout=compact&theme=transparent" alt="Langages"/>
 </p>
